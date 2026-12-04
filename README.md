@@ -9,14 +9,6 @@ This screenshot represents a basic demonstration of the Splunk environment.
 
 <img width="803" height="646" alt="image" src="https://github.com/user-attachments/assets/34b1458b-3ff9-4632-807f-ec4f2278d3b7" />
 
-This shows the system details for the Windows host machine used in the Splunk demonstration.
-
-<img width="975" height="676" alt="image" src="https://github.com/user-attachments/assets/2603c1b4-0e0e-4829-a76e-78f4dd222599" />
-
-
-This is the IP address of the LAMP Server.
-
-<img width="1337" height="387" alt="image" src="https://github.com/user-attachments/assets/ed3f5233-ad4f-4b56-82a0-35270bbc21cb" />
 
 Using the Splunk web interface, I ran the query source="WinEventLog:*" index="windowshost_index" to pull Windows Event Log data from the host machine. This demonstrates Splunk’s ability to collect and analyze logs from connected endpoints.
 
